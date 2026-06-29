@@ -1,0 +1,272 @@
+{
+  "nav": {
+    "researchers": "Researchers",
+    "publications": "Publications",
+    "journals": "Journals",
+    "areas": "Scientific Areas",
+    "institutions": "Institutions",
+    "about": "About",
+    "advancedSearch": "Advanced Search",
+    "login": "Sign In",
+    "register": "Register"
+  },
+  "home": {
+    "badge": "National Scientific Research Portal",
+    "title": "Discover, Connect and",
+    "titleHighlight": "Share Science",
+    "subtitle": "Cape Verde's scientific ecosystem in one portal. Access researchers, publications and leading journals.",
+    "searchPlaceholder": "Search researchers, publications, areas...",
+    "searchSuggestions": "Suggestions:",
+    "ctaCreateProfile": "Create Profile",
+    "ctaExplorePublications": "Explore Publications",
+    "stats": {
+      "researchers": "Researchers",
+      "publications": "Publications",
+      "institutions": "Institutions",
+      "journals": "Journals",
+      "areas": "Scientific Areas",
+      "countries": "Partner Countries"
+    },
+    "featuredResearchers": {
+      "subtitle": "Weekly Highlights",
+      "title": "Featured Researchers",
+      "viewAll": "View all →"
+    },
+    "recentPublications": {
+      "subtitle": "Recent Publications",
+      "title": "Latest Publications",
+      "viewAll": "View all →"
+    },
+    "exploreAreas": {
+      "subtitle": "Explore",
+      "title": "Scientific Areas",
+      "description": "Browse Cape Verdean research by scientific domain and find experts and publications in each field.",
+      "viewAll": "View all scientific areas →"
+    },
+    "cta": {
+      "title": "Are you a researcher in Cape Verde?",
+      "subtitle": "Create your researcher profile, link your publications and increase the visibility of your scientific work.",
+      "btnPrimary": "Create Free Profile",
+      "btnSecondary": "Learn More"
+    }
+  },
+  "researchers": {
+    "title": "Researchers",
+    "subtitle": "Meet Cape Verde's scientific researchers and access their profiles, publications and collaboration networks.",
+    "searchPlaceholder": "Search researcher, area or institution...",
+    "filters": {
+      "title": "Filter by",
+      "area": "Scientific Area",
+      "sortBy": "Sort by",
+      "sort": {
+        "mostCited": "Most Cited",
+        "mostPublications": "Most Publications",
+        "nameAz": "Name (A-Z)",
+        "hIndex": "h-index"
+      },
+      "integration": "Integration",
+      "withOrcid": "With ORCID",
+      "withScopus": "With Scopus",
+      "withScholar": "With Google Scholar"
+    },
+    "found": "{count} researchers found",
+    "metrics": {
+      "publications": "Publications",
+      "citations": "Citations",
+      "hIndex": "h-index"
+    },
+    "pagination": {
+      "previous": "← Previous",
+      "next": "Next →"
+    }
+  },
+  "researcher": {
+    "biography": "Biography",
+    "publications": "Publications",
+    "total": "total",
+    "viewAll": "View all →",
+    "externalProfiles": "External Profiles",
+    "researchAreas": "Research Areas",
+    "contact": "Contact",
+    "downloadCV": "Download CV",
+    "cvSection": {
+      "title": "Academic Curriculum Vitae",
+      "subtitle": "Download this researcher's full CV in PDF format."
+    }
+  },
+  "publications": {
+    "title": "Scientific Publications",
+    "subtitle": "Database of articles, theses and publications by Cape Verdean researchers.",
+    "searchPlaceholder": "Search by title, author, DOI or keywords...",
+    "types": {
+      "article": "Article",
+      "thesis": "Thesis",
+      "conference": "Conference",
+      "book": "Book"
+    },
+    "filters": {
+      "type": "Type",
+      "area": "Area",
+      "year": "Year",
+      "access": "Access",
+      "openAccess": "Open Access",
+      "withDoi": "With DOI",
+      "withPdf": "With PDF"
+    },
+    "sort": {
+      "label": "Sort:",
+      "recent": "Most Recent",
+      "cited": "Most Cited",
+      "relevance": "Relevance"
+    },
+    "found": "{count} publications found",
+    "citations": "{count} citations",
+    "abstract": "Abstract",
+    "keywords": "Keywords",
+    "cite": "How to Cite",
+    "actions": {
+      "access": "Access Article",
+      "share": "Share",
+      "save": "Save"
+    }
+  },
+  "journals": {
+    "title": "Scientific Journals",
+    "subtitle": "Catalogue of national and international scientific journals where Cape Verdean researchers publish.",
+    "searchPlaceholder": "Search by name, ISSN or area...",
+    "all": "All",
+    "openAccess": "Open Access",
+    "impactFactor": "Impact Factor",
+    "articles": "Articles",
+    "frequency": "Freq.",
+    "submitArticle": {
+      "title": "Submit Article",
+      "subtitle": "Submit your work for publication in this journal.",
+      "btn": "Submit"
+    }
+  },
+  "areas": {
+    "title": "Scientific Areas",
+    "subtitle": "Explore Cape Verdean research by scientific domain.",
+    "researchers": "researchers",
+    "publications": "publications",
+    "explore": "Explore",
+    "relatedAreas": "Related Areas"
+  },
+  "institutions": {
+    "title": "Institutions",
+    "subtitle": "Universities, research centres and laboratories producing scientific knowledge in Cape Verde.",
+    "searchPlaceholder": "Search institution, city or island...",
+    "types": {
+      "university": "University",
+      "research_center": "Research Centre",
+      "hospital": "Hospital",
+      "government": "Government"
+    },
+    "universities": "Universities",
+    "researchCenters": "Research Centres",
+    "researchers": "researchers",
+    "publications": "publications",
+    "founded": "Est.",
+    "officialSite": "Official site →"
+  },
+  "search": {
+    "title": "Advanced Search",
+    "placeholder": "Search researchers, publications, journals...",
+    "results": "{count} results for \"{query}\"",
+    "noResults": "No results for \"{query}\"",
+    "noResultsHint": "Try different search terms or explore by scientific area.",
+    "exploreAreas": "Explore Scientific Areas",
+    "tabs": {
+      "all": "All",
+      "researchers": "Researchers",
+      "publications": "Publications",
+      "journals": "Journals"
+    },
+    "browseByArea": "Browse by Area"
+  },
+  "auth": {
+    "welcomeBack": "Welcome back",
+    "createAccount": "Create account",
+    "recoverAccess": "Recover access",
+    "subtitle": {
+      "login": "Access your researcher profile",
+      "register": "Register for free on the portal",
+      "forgot": "We'll send instructions to your email"
+    },
+    "tabs": {
+      "login": "Sign In",
+      "register": "Register"
+    },
+    "fields": {
+      "username": "Username",
+      "email": "Institutional Email",
+      "password": "Password",
+      "passwordHint": "(min. 8 characters)",
+      "institution": "Institution",
+      "forgotPassword": "Forgot your password?"
+    },
+    "buttons": {
+      "loginGoogle": "Sign in with Google",
+      "registerGoogle": "Register with Google",
+      "loginOrcid": "Sign in with ORCID",
+      "login": "Sign In",
+      "register": "Create Account",
+      "sendReset": "Send Reset Email",
+      "backToLogin": "← Back to login"
+    },
+    "orWith": "or with email",
+    "terms": "By creating an account you agree to our {terms} and {privacy}.",
+    "termsLink": "Terms of Use",
+    "privacyLink": "Privacy Policy",
+    "scientificId": "You can also sign in with your scientific ID"
+  },
+  "about": {
+    "title": "About the Researchers Portal",
+    "subtitle": "The national portal bringing Cape Verde's science together in one digital ecosystem, promoting collaboration and visibility of national research.",
+    "mission": "Mission and Objectives",
+    "team": "Team and Partners",
+    "api": "Public API",
+    "contact": "Contact",
+    "stats": "The Portal in Numbers"
+  },
+  "common": {
+    "search": "Search",
+    "loading": "Loading...",
+    "doi": "DOI",
+    "year": "Year",
+    "citations": "Citations",
+    "previous": "← Previous",
+    "next": "Next →",
+    "viewAll": "View all",
+    "backToHome": "Home"
+  },
+  "footer": {
+    "tagline": "Cape Verde's scientific ecosystem in one portal. Connecting researchers, publications and institutions in a single knowledge ecosystem.",
+    "supportedBy": "Supported by",
+    "sections": {
+      "portal": "Portal",
+      "discover": "Discover",
+      "services": "Services"
+    },
+    "links": {
+      "about": "About the Portal",
+      "mission": "Mission and Objectives",
+      "team": "Team",
+      "contact": "Contact",
+      "researchers": "Researchers",
+      "publications": "Publications",
+      "journals": "Scientific Journals",
+      "areas": "Scientific Areas",
+      "institutions": "Institutions",
+      "advancedSearch": "Advanced Search",
+      "createProfile": "Create Profile",
+      "submitPublication": "Submit Publication",
+      "publicApi": "Public API"
+    },
+    "copyright": "© {year} Researchers Portal of Cape Verde. All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms of Use",
+    "accessibility": "Accessibility"
+  }
+}

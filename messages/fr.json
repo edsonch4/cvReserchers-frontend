@@ -1,0 +1,272 @@
+{
+  "nav": {
+    "researchers": "Chercheurs",
+    "publications": "Publications",
+    "journals": "Revues",
+    "areas": "Domaines Scientifiques",
+    "institutions": "Institutions",
+    "about": "À Propos",
+    "advancedSearch": "Recherche Avancée",
+    "login": "Connexion",
+    "register": "S'inscrire"
+  },
+  "home": {
+    "badge": "Portail National de Recherche Scientifique",
+    "title": "Découvrir, Connecter et",
+    "titleHighlight": "Partager la Science",
+    "subtitle": "L'écosystème scientifique du Cap-Vert réuni dans un seul portail. Accédez aux chercheurs, publications et revues de référence.",
+    "searchPlaceholder": "Rechercher chercheurs, publications, domaines...",
+    "searchSuggestions": "Suggestions :",
+    "ctaCreateProfile": "Créer un Profil",
+    "ctaExplorePublications": "Explorer les Publications",
+    "stats": {
+      "researchers": "Chercheurs",
+      "publications": "Publications",
+      "institutions": "Institutions",
+      "journals": "Revues",
+      "areas": "Domaines Scientifiques",
+      "countries": "Pays Partenaires"
+    },
+    "featuredResearchers": {
+      "subtitle": "À la Une cette Semaine",
+      "title": "Chercheurs en Vedette",
+      "viewAll": "Voir tous →"
+    },
+    "recentPublications": {
+      "subtitle": "Publications Récentes",
+      "title": "Dernières Publications",
+      "viewAll": "Voir toutes →"
+    },
+    "exploreAreas": {
+      "subtitle": "Explorer",
+      "title": "Domaines Scientifiques",
+      "description": "Parcourez la recherche cap-verdienne par domaine scientifique et trouvez des experts et des publications dans chaque domaine.",
+      "viewAll": "Voir tous les domaines scientifiques →"
+    },
+    "cta": {
+      "title": "Êtes-vous chercheur au Cap-Vert ?",
+      "subtitle": "Créez votre profil de chercheur, associez vos publications et augmentez la visibilité de vos travaux scientifiques.",
+      "btnPrimary": "Créer un Profil Gratuit",
+      "btnSecondary": "En Savoir Plus"
+    }
+  },
+  "researchers": {
+    "title": "Chercheurs",
+    "subtitle": "Découvrez les chercheurs scientifiques du Cap-Vert et accédez à leurs profils, publications et réseaux de collaboration.",
+    "searchPlaceholder": "Rechercher un chercheur, un domaine ou une institution...",
+    "filters": {
+      "title": "Filtrer par",
+      "area": "Domaine Scientifique",
+      "sortBy": "Trier par",
+      "sort": {
+        "mostCited": "Plus Cités",
+        "mostPublications": "Plus de Publications",
+        "nameAz": "Nom (A-Z)",
+        "hIndex": "h-index"
+      },
+      "integration": "Intégration",
+      "withOrcid": "Avec ORCID",
+      "withScopus": "Avec Scopus",
+      "withScholar": "Avec Google Scholar"
+    },
+    "found": "{count} chercheurs trouvés",
+    "metrics": {
+      "publications": "Publications",
+      "citations": "Citations",
+      "hIndex": "h-index"
+    },
+    "pagination": {
+      "previous": "← Précédent",
+      "next": "Suivant →"
+    }
+  },
+  "researcher": {
+    "biography": "Biographie",
+    "publications": "Publications",
+    "total": "total",
+    "viewAll": "Voir toutes →",
+    "externalProfiles": "Profils Externes",
+    "researchAreas": "Domaines de Recherche",
+    "contact": "Contact",
+    "downloadCV": "Télécharger CV",
+    "cvSection": {
+      "title": "Curriculum Vitae Académique",
+      "subtitle": "Téléchargez le CV complet de ce chercheur au format PDF."
+    }
+  },
+  "publications": {
+    "title": "Publications Scientifiques",
+    "subtitle": "Base de données d'articles, thèses et publications de chercheurs cap-verdiens.",
+    "searchPlaceholder": "Rechercher par titre, auteur, DOI ou mots-clés...",
+    "types": {
+      "article": "Article",
+      "thesis": "Thèse",
+      "conference": "Conférence",
+      "book": "Livre"
+    },
+    "filters": {
+      "type": "Type",
+      "area": "Domaine",
+      "year": "Année",
+      "access": "Accès",
+      "openAccess": "Accès Ouvert",
+      "withDoi": "Avec DOI",
+      "withPdf": "Avec PDF"
+    },
+    "sort": {
+      "label": "Trier :",
+      "recent": "Plus Récents",
+      "cited": "Plus Cités",
+      "relevance": "Pertinence"
+    },
+    "found": "{count} publications trouvées",
+    "citations": "{count} citations",
+    "abstract": "Résumé",
+    "keywords": "Mots-clés",
+    "cite": "Comment Citer",
+    "actions": {
+      "access": "Accéder à l'Article",
+      "share": "Partager",
+      "save": "Enregistrer"
+    }
+  },
+  "journals": {
+    "title": "Revues Scientifiques",
+    "subtitle": "Catalogue de revues scientifiques nationales et internationales où publient les chercheurs cap-verdiens.",
+    "searchPlaceholder": "Rechercher par nom, ISSN ou domaine...",
+    "all": "Toutes",
+    "openAccess": "Accès Ouvert",
+    "impactFactor": "Facteur d'Impact",
+    "articles": "Articles",
+    "frequency": "Fréq.",
+    "submitArticle": {
+      "title": "Soumettre un Article",
+      "subtitle": "Soumettez votre travail pour publication dans cette revue.",
+      "btn": "Soumettre"
+    }
+  },
+  "areas": {
+    "title": "Domaines Scientifiques",
+    "subtitle": "Explorez la recherche cap-verdienne par domaine scientifique.",
+    "researchers": "chercheurs",
+    "publications": "publications",
+    "explore": "Explorer",
+    "relatedAreas": "Domaines Connexes"
+  },
+  "institutions": {
+    "title": "Institutions",
+    "subtitle": "Universités, centres de recherche et laboratoires produisant des connaissances scientifiques au Cap-Vert.",
+    "searchPlaceholder": "Rechercher une institution, une ville ou une île...",
+    "types": {
+      "university": "Université",
+      "research_center": "Centre de Recherche",
+      "hospital": "Hôpital",
+      "government": "Gouvernement"
+    },
+    "universities": "Universités",
+    "researchCenters": "Centres de Recherche",
+    "researchers": "chercheurs",
+    "publications": "publications",
+    "founded": "Fond.",
+    "officialSite": "Site officiel →"
+  },
+  "search": {
+    "title": "Recherche Avancée",
+    "placeholder": "Rechercher chercheurs, publications, revues...",
+    "results": "{count} résultats pour \"{query}\"",
+    "noResults": "Aucun résultat pour \"{query}\"",
+    "noResultsHint": "Essayez d'autres termes de recherche ou explorez par domaine scientifique.",
+    "exploreAreas": "Explorer les Domaines Scientifiques",
+    "tabs": {
+      "all": "Tout",
+      "researchers": "Chercheurs",
+      "publications": "Publications",
+      "journals": "Revues"
+    },
+    "browseByArea": "Parcourir par Domaine"
+  },
+  "auth": {
+    "welcomeBack": "Bon retour",
+    "createAccount": "Créer un compte",
+    "recoverAccess": "Récupérer l'accès",
+    "subtitle": {
+      "login": "Accédez à votre profil de chercheur",
+      "register": "Inscrivez-vous gratuitement sur le portail",
+      "forgot": "Nous vous enverrons les instructions par email"
+    },
+    "tabs": {
+      "login": "Connexion",
+      "register": "S'inscrire"
+    },
+    "fields": {
+      "username": "Nom d'utilisateur",
+      "email": "Email Institutionnel",
+      "password": "Mot de passe",
+      "passwordHint": "(min. 8 caractères)",
+      "institution": "Institution",
+      "forgotPassword": "Mot de passe oublié ?"
+    },
+    "buttons": {
+      "loginGoogle": "Se connecter avec Google",
+      "registerGoogle": "S'inscrire avec Google",
+      "loginOrcid": "Se connecter avec ORCID",
+      "login": "Se connecter",
+      "register": "Créer un compte",
+      "sendReset": "Envoyer l'email de réinitialisation",
+      "backToLogin": "← Retour à la connexion"
+    },
+    "orWith": "ou avec email",
+    "terms": "En créant un compte vous acceptez nos {terms} et notre {privacy}.",
+    "termsLink": "Conditions d'utilisation",
+    "privacyLink": "Politique de confidentialité",
+    "scientificId": "Vous pouvez aussi vous connecter avec votre ID scientifique"
+  },
+  "about": {
+    "title": "À Propos du Portail des Chercheurs",
+    "subtitle": "Le portail national qui réunit la science du Cap-Vert dans un seul écosystème numérique, favorisant la collaboration et la visibilité de la recherche nationale.",
+    "mission": "Mission et Objectifs",
+    "team": "Équipe et Partenaires",
+    "api": "API Publique",
+    "contact": "Contact",
+    "stats": "Le Portail en Chiffres"
+  },
+  "common": {
+    "search": "Rechercher",
+    "loading": "Chargement...",
+    "doi": "DOI",
+    "year": "Année",
+    "citations": "Citations",
+    "previous": "← Précédent",
+    "next": "Suivant →",
+    "viewAll": "Voir tous",
+    "backToHome": "Accueil"
+  },
+  "footer": {
+    "tagline": "L'écosystème scientifique du Cap-Vert réuni dans un seul portail. Nous relions chercheurs, publications et institutions dans un seul écosystème de la connaissance.",
+    "supportedBy": "Soutenu par",
+    "sections": {
+      "portal": "Portail",
+      "discover": "Découvrir",
+      "services": "Services"
+    },
+    "links": {
+      "about": "À Propos du Portail",
+      "mission": "Mission et Objectifs",
+      "team": "Équipe",
+      "contact": "Contact",
+      "researchers": "Chercheurs",
+      "publications": "Publications",
+      "journals": "Revues Scientifiques",
+      "areas": "Domaines Scientifiques",
+      "institutions": "Institutions",
+      "advancedSearch": "Recherche Avancée",
+      "createProfile": "Créer un Profil",
+      "submitPublication": "Soumettre une Publication",
+      "publicApi": "API Publique"
+    },
+    "copyright": "© {year} Portail des Chercheurs du Cap-Vert. Tous droits réservés.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d'utilisation",
+    "accessibility": "Accessibilité"
+  }
+}

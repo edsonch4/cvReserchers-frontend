@@ -1,0 +1,52 @@
+<svg viewBox="0 0 420 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- ── Icon mark ─────────────────────────────────────── -->
+  <rect width="80" height="80" rx="18" fill="#1B3F7A"/>
+
+  <!-- Network lines -->
+  <line x1="40" y1="33" x2="57" y2="22" stroke="#2A5BA8" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="40" y1="33" x2="23" y2="24" stroke="#2A5BA8" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="40" y1="33" x2="55" y2="47" stroke="#0D9488" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="40" y1="33" x2="25" y2="48" stroke="#0D9488" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="57" y1="22" x2="65" y2="14" stroke="#3B72C8" stroke-width="1"   stroke-linecap="round"/>
+  <line x1="23" y1="24" x2="15" y2="17" stroke="#3B72C8" stroke-width="1"   stroke-linecap="round"/>
+  <line x1="55" y1="47" x2="62" y2="58" stroke="#14B8A6" stroke-width="1"   stroke-linecap="round"/>
+  <line x1="25" y1="48" x2="18" y2="58" stroke="#14B8A6" stroke-width="1"   stroke-linecap="round"/>
+
+  <!-- Peripheral nodes -->
+  <circle cx="65" cy="14" r="3"   fill="#3B72C8" opacity="0.85"/>
+  <circle cx="15" cy="17" r="2.8" fill="#3B72C8" opacity="0.75"/>
+  <circle cx="57" cy="22" r="4.2" fill="#6B9FDF"/>
+  <circle cx="23" cy="24" r="3.8" fill="#6B9FDF"/>
+  <circle cx="55" cy="47" r="4.5" fill="#0D9488"/>
+  <circle cx="25" cy="48" r="3.8" fill="#0D9488"/>
+  <circle cx="62" cy="58" r="2.8" fill="#14B8A6" opacity="0.8"/>
+  <circle cx="18" cy="58" r="2.5" fill="#14B8A6" opacity="0.8"/>
+
+  <!-- Centre glow -->
+  <circle cx="40" cy="33" r="13" fill="#F59E0B" opacity="0.15"/>
+  <!-- Central hub -->
+  <circle cx="40" cy="33" r="10" fill="#F59E0B"/>
+  <circle cx="40" cy="33" r="7.5" fill="#1B3F7A"/>
+  <!-- Person icon -->
+  <circle cx="40" cy="30.5" r="2.5" fill="white"/>
+  <path d="M35 38.5 Q35.8 35.5 40 35.2 Q44.2 35.5 45 38.5" stroke="white" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+
+  <!-- "CV" at bottom of icon -->
+  <text x="40" y="69" font-family="'Arial Black', Arial, sans-serif" font-size="12" font-weight="900" fill="white" text-anchor="middle" letter-spacing="3.5">CV</text>
+  <line x1="28" y1="72" x2="52" y2="72" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- ── Text ────────────────────────────────────────────── -->
+  <!-- "Investigadores" -->
+  <text x="100" y="38" font-family="'Arial Black', Arial, sans-serif" font-size="24" font-weight="900" fill="#0D1B35" letter-spacing="-0.5">Investigadores</text>
+
+  <!-- Divider dot -->
+  <circle cx="98" cy="52" r="2.5" fill="#F59E0B"/>
+
+  <!-- "Portal Nacional de Investigação Científica" -->
+  <text x="108" y="57" font-family="Arial, sans-serif" font-size="11" fill="#475569" letter-spacing="0.2">Portal Nacional de Investigação Científica</text>
+
+  <!-- "Cabo Verde" badge -->
+  <rect x="99" y="62" width="82" height="14" rx="7" fill="#0D9488" opacity="0.12"/>
+  <text x="140" y="73" font-family="'Arial Black', Arial, sans-serif" font-size="10" font-weight="900" fill="#0A7C73" text-anchor="middle" letter-spacing="2">CABO VERDE</text>
+</svg>

@@ -1,0 +1,272 @@
+{
+  "nav": {
+    "researchers": "Investigadores",
+    "publications": "Publicações",
+    "journals": "Revistas",
+    "areas": "Áreas Científicas",
+    "institutions": "Instituições",
+    "about": "Sobre",
+    "advancedSearch": "Pesquisa Avançada",
+    "login": "Entrar",
+    "register": "Registar"
+  },
+  "home": {
+    "badge": "Portal Nacional de Investigação Científica",
+    "title": "Descobrir, Conectar e",
+    "titleHighlight": "Partilhar Ciência",
+    "subtitle": "O ecossistema científico de Cabo Verde reunido num único portal. Aceda a investigadores, publicações e revistas de referência.",
+    "searchPlaceholder": "Pesquisar investigadores, publicações, áreas...",
+    "searchSuggestions": "Sugestões:",
+    "ctaCreateProfile": "Criar Perfil",
+    "ctaExplorePublications": "Explorar Publicações",
+    "stats": {
+      "researchers": "Investigadores",
+      "publications": "Publicações",
+      "institutions": "Instituições",
+      "journals": "Revistas",
+      "areas": "Áreas Científicas",
+      "countries": "Países Parceiros"
+    },
+    "featuredResearchers": {
+      "subtitle": "Destaques da Semana",
+      "title": "Investigadores em Destaque",
+      "viewAll": "Ver todos →"
+    },
+    "recentPublications": {
+      "subtitle": "Publicações Recentes",
+      "title": "Últimas Publicações",
+      "viewAll": "Ver todas →"
+    },
+    "exploreAreas": {
+      "subtitle": "Explorar",
+      "title": "Áreas Científicas",
+      "description": "Navegue pela investigação cabo-verdiana por domínio científico e encontre especialistas e publicações em cada área.",
+      "viewAll": "Ver todas as áreas científicas →"
+    },
+    "cta": {
+      "title": "É investigador em Cabo Verde?",
+      "subtitle": "Crie o seu perfil de investigador, associe as suas publicações e aumente a visibilidade do seu trabalho científico.",
+      "btnPrimary": "Criar Perfil Gratuito",
+      "btnSecondary": "Saber Mais"
+    }
+  },
+  "researchers": {
+    "title": "Investigadores",
+    "subtitle": "Conheça os investigadores científicos de Cabo Verde e aceda aos seus perfis, publicações e redes de colaboração.",
+    "searchPlaceholder": "Pesquisar investigador, área ou instituição...",
+    "filters": {
+      "title": "Filtrar por",
+      "area": "Área Científica",
+      "sortBy": "Ordenar por",
+      "sort": {
+        "mostCited": "Mais Citados",
+        "mostPublications": "Mais Publicações",
+        "nameAz": "Nome (A-Z)",
+        "hIndex": "h-index"
+      },
+      "integration": "Integração",
+      "withOrcid": "Com ORCID",
+      "withScopus": "Com Scopus",
+      "withScholar": "Com Google Scholar"
+    },
+    "found": "{count} investigadores encontrados",
+    "metrics": {
+      "publications": "Publicações",
+      "citations": "Citações",
+      "hIndex": "h-index"
+    },
+    "pagination": {
+      "previous": "← Anterior",
+      "next": "Próximo →"
+    }
+  },
+  "researcher": {
+    "biography": "Biografia",
+    "publications": "Publicações",
+    "total": "total",
+    "viewAll": "Ver todas →",
+    "externalProfiles": "Perfis Externos",
+    "researchAreas": "Áreas de Investigação",
+    "contact": "Contacto",
+    "downloadCV": "Descarregar CV",
+    "cvSection": {
+      "title": "Curriculum Vitae Académico",
+      "subtitle": "Descarregue o CV completo deste investigador em formato PDF."
+    }
+  },
+  "publications": {
+    "title": "Publicações Científicas",
+    "subtitle": "Base de dados de artigos, teses e publicações de investigadores cabo-verdianos.",
+    "searchPlaceholder": "Pesquisar por título, autor, DOI ou palavras-chave...",
+    "types": {
+      "article": "Artigo",
+      "thesis": "Tese",
+      "conference": "Conferência",
+      "book": "Livro"
+    },
+    "filters": {
+      "type": "Tipo",
+      "area": "Área",
+      "year": "Ano",
+      "access": "Acesso",
+      "openAccess": "Acesso Aberto",
+      "withDoi": "Com DOI",
+      "withPdf": "Com PDF"
+    },
+    "sort": {
+      "label": "Ordenar:",
+      "recent": "Mais Recentes",
+      "cited": "Mais Citados",
+      "relevance": "Relevância"
+    },
+    "found": "{count} publicações encontradas",
+    "citations": "{count} citações",
+    "abstract": "Resumo",
+    "keywords": "Palavras-chave",
+    "cite": "Como Citar",
+    "actions": {
+      "access": "Aceder ao Artigo",
+      "share": "Partilhar",
+      "save": "Guardar"
+    }
+  },
+  "journals": {
+    "title": "Revistas Científicas",
+    "subtitle": "Catálogo de revistas científicas nacionais e internacionais onde investigadores cabo-verdianos publicam.",
+    "searchPlaceholder": "Pesquisar por nome, ISSN ou área...",
+    "all": "Todas",
+    "openAccess": "Acesso Aberto",
+    "impactFactor": "Impact Factor",
+    "articles": "Artigos",
+    "frequency": "Freq.",
+    "submitArticle": {
+      "title": "Submeter Artigo",
+      "subtitle": "Submeta o seu trabalho para publicação nesta revista.",
+      "btn": "Submeter"
+    }
+  },
+  "areas": {
+    "title": "Áreas Científicas",
+    "subtitle": "Explore a investigação cabo-verdiana por domínio científico.",
+    "researchers": "investigadores",
+    "publications": "publicações",
+    "explore": "Explorar",
+    "relatedAreas": "Áreas Relacionadas"
+  },
+  "institutions": {
+    "title": "Instituições",
+    "subtitle": "Universidades, centros de investigação e laboratórios que produzem conhecimento científico em Cabo Verde.",
+    "searchPlaceholder": "Pesquisar instituição, cidade ou ilha...",
+    "types": {
+      "university": "Universidade",
+      "research_center": "Centro de Investigação",
+      "hospital": "Hospital",
+      "government": "Governo"
+    },
+    "universities": "Universidades",
+    "researchCenters": "Centros de Investigação",
+    "researchers": "investigadores",
+    "publications": "publicações",
+    "founded": "Fund.",
+    "officialSite": "Site oficial →"
+  },
+  "search": {
+    "title": "Pesquisa Avançada",
+    "placeholder": "Pesquisar investigadores, publicações, revistas...",
+    "results": "{count} resultados para \"{query}\"",
+    "noResults": "Sem resultados para \"{query}\"",
+    "noResultsHint": "Tente pesquisar com outros termos ou explore por área científica.",
+    "exploreAreas": "Explorar Áreas Científicas",
+    "tabs": {
+      "all": "Tudo",
+      "researchers": "Investigadores",
+      "publications": "Publicações",
+      "journals": "Revistas"
+    },
+    "browseByArea": "Explore por Área"
+  },
+  "auth": {
+    "welcomeBack": "Bem-vindo de volta",
+    "createAccount": "Criar conta",
+    "recoverAccess": "Recuperar acesso",
+    "subtitle": {
+      "login": "Aceda ao seu perfil de investigador",
+      "register": "Registe-se gratuitamente no portal",
+      "forgot": "Enviaremos instruções para o seu email"
+    },
+    "tabs": {
+      "login": "Entrar",
+      "register": "Registar"
+    },
+    "fields": {
+      "username": "Nome de utilizador",
+      "email": "Email Institucional",
+      "password": "Palavra-passe",
+      "passwordHint": "(mín. 8 caracteres)",
+      "institution": "Instituição",
+      "forgotPassword": "Esqueceu a palavra-passe?"
+    },
+    "buttons": {
+      "loginGoogle": "Entrar com Google",
+      "registerGoogle": "Registar com Google",
+      "loginOrcid": "Entrar com ORCID",
+      "login": "Entrar",
+      "register": "Criar Conta",
+      "sendReset": "Enviar Email de Recuperação",
+      "backToLogin": "← Voltar ao login"
+    },
+    "orWith": "ou com email",
+    "terms": "Ao criar uma conta aceita os {terms} e a {privacy}.",
+    "termsLink": "Termos de Uso",
+    "privacyLink": "Política de Privacidade",
+    "scientificId": "Também pode entrar com o seu ID científico"
+  },
+  "about": {
+    "title": "Sobre o Portal de Investigadores",
+    "subtitle": "O portal nacional que reúne a ciência de Cabo Verde num único ecossistema digital, promovendo a colaboração e a visibilidade da investigação nacional.",
+    "mission": "Missão e Objetivos",
+    "team": "Equipa e Parceiros",
+    "api": "API Pública",
+    "contact": "Contacto",
+    "stats": "O Portal em Números"
+  },
+  "common": {
+    "search": "Pesquisar",
+    "loading": "A carregar...",
+    "doi": "DOI",
+    "year": "Ano",
+    "citations": "Citações",
+    "previous": "← Anterior",
+    "next": "Próximo →",
+    "viewAll": "Ver todos",
+    "backToHome": "Início"
+  },
+  "footer": {
+    "tagline": "O ecossistema científico de Cabo Verde reunido num único portal. Ligamos investigadores, publicações e instituições num único ecossistema de conhecimento.",
+    "supportedBy": "Apoiado por",
+    "sections": {
+      "portal": "Portal",
+      "discover": "Descobrir",
+      "services": "Serviços"
+    },
+    "links": {
+      "about": "Sobre o Portal",
+      "mission": "Missão e Objetivos",
+      "team": "Equipa",
+      "contact": "Contacto",
+      "researchers": "Investigadores",
+      "publications": "Publicações",
+      "journals": "Revistas Científicas",
+      "areas": "Áreas Científicas",
+      "institutions": "Instituições",
+      "advancedSearch": "Pesquisa Avançada",
+      "createProfile": "Criar Perfil",
+      "submitPublication": "Submeter Publicação",
+      "publicApi": "API Pública"
+    },
+    "copyright": "© {year} Portal de Investigadores de Cabo Verde. Todos os direitos reservados.",
+    "privacy": "Privacidade",
+    "terms": "Termos de Uso",
+    "accessibility": "Acessibilidade"
+  }
+}
